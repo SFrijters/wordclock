@@ -3,11 +3,11 @@
     "arduino-indexes": {
       "flake": false,
       "locked": {
-        "lastModified": 1758672062,
-        "narHash": "sha256-LF8xGJrdJ3TrxIeqdSozGCsHAz0BiCz1Ui/PRE5VE4o=",
+        "lastModified": 1796515248,
+        "narHash": "sha256-183UG6+Q7dpQ9pFtmPOxo8syjc/VKm0T7+mQb82Y2Tw=",
         "owner": "bouk",
         "repo": "arduino-indexes",
-        "rev": "a37e05504bb6f8a9642199aa664954a66c1f0453",
+        "rev": "3292ef9c6f466b08c093777962f205967c740077",
         "type": "github"
       },
       "original": {
@@ -18,11 +18,11 @@
     },
     "arduino-nix": {
       "locked": {
-        "lastModified": 1758613361,
-        "narHash": "sha256-ulyRVe492In6I/jXhCYzLuPwoQqv+jhDLHUikK0jdh0=",
+        "lastModified": 1795520946,
+        "narHash": "sha256-ELL0uIrEMnwWlAt9bIrCdOmIB3WsdKruIwA1dK3DaJA=",
         "owner": "bouk",
         "repo": "arduino-nix",
-        "rev": "cfa82ced5b5d9436edec9238cf493f6b2c643869",
+        "rev": "68a2861c488229cdf88ccf0e13f02c9a295d190d",
         "type": "github"
       },
       "original": {
@@ -33,16 +33,16 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1780203844,
-        "narHash": "sha256-K5sT4jTpGs15ADhviMKNBH38REpPf5Q6mM1+N6cArVE=",
+        "lastModified": 1796288735,
+        "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "b51242d7d43689db2f3be91bd05d5b24fbb469c4",
+        "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
